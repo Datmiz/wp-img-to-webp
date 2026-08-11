@@ -1,0 +1,206 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WebP Optimizer 1.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/support\n"
+"POT-Creation-Date: 2026-08-11 00:00+0000\n"
+"PO-Revision-Date: 2026-08-11 00:00+0000\n"
+"Last-Translator: WebP Optimizer\n"
+"Language-Team: Español\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: opencode\n"
+"X-Domain: webp-optimizer\n"
+
+msgid "1 año"
+msgstr "1 año"
+
+msgid "180 días"
+msgstr "180 días"
+
+msgid "30 días"
+msgstr "30 días"
+
+msgid "7 días"
+msgstr "7 días"
+
+msgid "90 días"
+msgstr "90 días"
+
+msgid "Activado"
+msgstr "Activado"
+
+msgid "Activo"
+msgstr "Activo"
+
+msgid "Ajustes"
+msgstr "Ajustes"
+
+msgid "Archivo en disco"
+msgstr "Archivo en disco"
+
+msgid "Archivo no encontrado en disco"
+msgstr "Archivo no encontrado en disco"
+
+msgid "Cada minuto"
+msgstr "Cada minuto"
+
+msgid "¿Cancelar la operación en curso?"
+msgstr "¿Cancelar la operación en curso?"
+
+msgid "Conversión"
+msgstr "Conversión"
+
+msgid "Conversiones reversibles: %d"
+msgstr "Conversiones reversibles: %d"
+
+msgid "Convertida"
+msgstr "Convertida"
+
+msgid "¿Convertir y reemplazar las imágenes seleccionadas?"
+msgstr "¿Convertir y reemplazar las imágenes seleccionadas?"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Desactivado"
+msgstr "Desactivado"
+
+msgid "Eliminaciones programadas: %d"
+msgstr "Eliminaciones programadas: %d"
+
+msgid "¿Eliminar permanentemente TODOS los originales con WebP válido?"
+msgstr "¿Eliminar permanentemente TODOS los originales con WebP válido?"
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Escanear"
+msgstr "Escanear"
+
+msgid "Escaneo"
+msgstr "Escaneo"
+
+msgid "Esta acción eliminará permanentemente los archivos originales seleccionados. Los WebP conservan su validez. ¿Continuar?"
+msgstr "Esta acción eliminará permanentemente los archivos originales seleccionados. Los WebP conservan su validez. ¿Continuar?"
+
+msgid "Excluida por regla de configuración"
+msgstr "Excluida por regla de configuración"
+
+msgid "Formato no soportado"
+msgstr "Formato no soportado"
+
+msgid "Guardar ajustes"
+msgstr "Guardar ajustes"
+
+msgid "Herramientas"
+msgstr "Herramientas"
+
+msgid "Imágenes"
+msgstr "Imágenes"
+
+msgid "Inactivo"
+msgstr "Inactivo"
+
+msgid "Inexistente"
+msgstr "Inexistente"
+
+msgid "La eliminación automática está desactivada. Actívala en Ajustes."
+msgstr "La eliminación automática está desactivada. Actívala en Ajustes."
+
+msgid "Logs"
+msgstr "Logs"
+
+msgid "Motor de conversión activo: %s"
+msgstr "Motor de conversión activo: %s"
+
+msgid "No"
+msgstr "No"
+
+msgid "No disponible"
+msgstr "No disponible"
+
+msgid "No generado"
+msgstr "No generado"
+
+msgid "No tienes permisos suficientes."
+msgstr "No tienes permisos suficientes."
+
+msgid "Nunca"
+msgstr "Nunca"
+
+msgid "Omitida"
+msgstr "Omitida"
+
+msgid "Opción"
+msgstr "Opción"
+
+msgid "Operación iniciada"
+msgstr "Operación iniciada"
+
+msgid "Operaciones"
+msgstr "Operaciones"
+
+msgid "Original eliminada"
+msgstr "Original eliminada"
+
+msgid "Pendiente"
+msgstr "Pendiente"
+
+msgid "Pendiente de eliminación"
+msgstr "Pendiente de eliminación"
+
+msgid "Procesando"
+msgstr "Procesando"
+
+msgid "Reemplazando"
+msgstr "Reemplazando"
+
+msgid "Reemplazo realizado"
+msgstr "Reemplazo realizado"
+
+msgid "Revertida"
+msgstr "Revertida"
+
+msgid "¿Revertir la conversión de las imágenes seleccionadas?"
+msgstr "¿Revertir la conversión de las imágenes seleccionadas?"
+
+msgid "¿Revertir TODAS las conversiones reversibles?"
+msgstr "¿Revertir TODAS las conversiones reversibles?"
+
+msgid "Rollback"
+msgstr "Rollback"
+
+msgid "Selecciona al menos una imagen."
+msgstr "Selecciona al menos una imagen."
+
+msgid "Sí"
+msgstr "Sí"
+
+msgid "Simulación"
+msgstr "Simulación"
+
+msgid "Sin permisos"
+msgstr "Sin permisos"
+
+msgid "Term meta"
+msgstr "Term meta"
+
+msgid "Term taxonomía"
+msgstr "Term taxonomía"
+
+msgid "Término"
+msgstr "Término"
+
+msgid "User meta"
+msgstr "User meta"
+
+msgid "Usos"
+msgstr "Usos"
+
+msgid "Verificación de seguridad fallida."
+msgstr "Verificación de seguridad fallida."
+
+msgid "WebP Optimizer"
+msgstr "WebP Optimizer"

@@ -1,0 +1,266 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WebP Optimizer 1.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/support\n"
+"POT-Creation-Date: 2026-08-11 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: opencode\n"
+"Language-Team: \n"
+
+#: includes/views/plugin.php
+msgid "1 año"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "180 días"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "30 días"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "7 días"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "90 días"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Activado"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Activo"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Ajustes"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Archivo en disco"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Archivo no encontrado en disco"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Cada minuto"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "¿Cancelar la operación en curso?"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Conversión"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Conversiones reversibles: %d"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Convertida"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "¿Convertir y reemplazar las imágenes seleccionadas?"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Dashboard"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Desactivado"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Eliminaciones programadas: %d"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "¿Eliminar permanentemente TODOS los originales con WebP válido?"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Error"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Escanear"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Escaneo"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Esta acción eliminará permanentemente los archivos originales seleccionados. Los WebP conservan su validez. ¿Continuar?"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Excluida por regla de configuración"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Formato no soportado"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Guardar ajustes"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Herramientas"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Imágenes"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Inactivo"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Inexistente"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "La eliminación automática está desactivada. Actívala en Ajustes."
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Logs"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Motor de conversión activo: %s"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "No"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "No disponible"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "No generado"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "No tienes permisos suficientes."
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Nunca"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Omitida"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Opción"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Operación iniciada"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Operaciones"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Original eliminada"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Pendiente"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Pendiente de eliminación"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Procesando"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Reemplazando"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Reemplazo realizado"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Revertida"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "¿Revertir la conversión de las imágenes seleccionadas?"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "¿Revertir TODAS las conversiones reversibles?"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Rollback"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Selecciona al menos una imagen."
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Sí"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Simulación"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Sin permisos"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Term meta"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Term taxonomía"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Término"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "User meta"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Usos"
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "Verificación de seguridad fallida."
+msgstr ""
+
+#: includes/views/plugin.php
+msgid "WebP Optimizer"
+msgstr ""
